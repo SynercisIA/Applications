@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transformez vos idées en landing pages impeccables en moins de 30 secondes</title>
+  <meta name="description" content="Lancez votre offre avec LandingIA, le SaaS no-code conçu pour créer des landing pages optimisées rapidement.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white">
+  
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900 text-white px-6 py-16 md:px-12 md:py-24">
+    <div class="max-w-3xl mx-auto text-center">
+      <span class="inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 px-4 py-1.5 rounded-full text-sm mb-6">⭐ ✅ Optimisé pour la conversion</span>
+      <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Transformez vos idées en landing pages impeccables en moins de 30 secondes</h1>
+      <p class="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">La solution no-code ultime pour des conversions maximales</p>
+      <a href="https://vivacious-landing-ai-build.base44.app" class="inline-flex items-center gap-2 bg-white text-slate-900 hover:bg-slate-100 h-14 px-8 text-base font-semibold rounded-full shadow-2xl">
+        Créez votre première landing page maintenant →
+      </a>
+    </div>
+  </section>
+
+  
+  <!-- Pitch Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20 bg-slate-50">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-xl md:text-2xl font-semibold text-slate-900 mb-6">Lancez votre offre avec LandingIA, le SaaS no-code conçu pour créer des landing pages optimisées rapidement.</p>
+      <p class="text-base md:text-lg text-slate-600 leading-relaxed">Imaginez pouvoir concevoir une landing page parfaite en quelques secondes, sans aucune compétence technique. Avec LandingIA, c’est désormais possible ! Notre application utilise l’intelligence artificielle et l’automatisation pour vous fournir des pages professionnelles prêtes à publier, maximisées pour la conversion. Que vous soyez entrepreneur, créateur de contenu ou agent de marketing, LandingIA vous aide à passer de l’idée au test en un éclair.</p>
+    </div>
+  </section>
+
+  
+  <!-- Problem / Solution Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+        <div class="bg-red-50 rounded-2xl p-8 border border-red-100">
+          <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mb-5">⏰</div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-3">Le problème</h3>
+          <p class="text-slate-600 leading-relaxed">Créer une landing page efficace peut être une tâche complexe et chronophage, nécessitant souvent des compétences techniques que beaucoup d'entrepreneurs ne possèdent pas.</p>
+        </div>
+        <div class="bg-green-50 rounded-2xl p-8 border border-green-100">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-5">⚡</div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-3">La solution</h3>
+          <p class="text-slate-600 leading-relaxed">LandingIA élimine ces obstacles avec une application no-code capable de générer instantanément des landing pages de haut niveau, optimisées pour la conversion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Benefits Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20 bg-gradient-to-b from-white to-slate-50">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">Pourquoi choisir cette solution ?</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Création ultra-rapide</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Zéro compétence technique requise</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Design attractif et moderne</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Personnalisation intelligente des contenus</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Gain de temps massif</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Idéal pour l’A/B testing</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">✓</div>
+          <p class="text-slate-700 font-medium">Publication immédiate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Features Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">Ce que vous obtenez</h2>
+      <div class="space-y-4">
+        
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Génération de landing pages en moins de 30 secondes</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Modèles modernes adaptés à votre secteur</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Automatisation intelligente du contenu</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Options de personnalisation variées</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Analyse intégrée des performances</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Exportation facile et mise en ligne directe</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Support client premium</p>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-xl">
+          <div class="w-6 h-6 bg-indigo-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 text-white text-sm">✓</div>
+          <p class="text-slate-700">Mises à jour régulières et nouvelles fonctionnalités</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Pricing Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20 bg-gradient-to-br from-indigo-600 to-violet-600 text-white">
+    <div class="max-w-2xl mx-auto text-center">
+      <span class="inline-block bg-white/20 text-white border border-white/30 px-4 py-1.5 rounded-full text-sm mb-6">Offre spéciale</span>
+      <h2 class="text-2xl md:text-4xl font-bold mb-6">Commencez gratuitement et passez au plan Premium pour débloquer toutes les fonctionnalités !</h2>
+      <div class="text-5xl md:text-6xl font-bold mb-8">19€ / mois</div>
+      
+      <div class="mb-8 space-y-2">
+        <div class="flex items-center justify-center gap-2 text-indigo-100">✓ Essai gratuit de 14 jours</div><div class="flex items-center justify-center gap-2 text-indigo-100">✓ Accès à tous les modèles premium</div><div class="flex items-center justify-center gap-2 text-indigo-100">✓ Assistance prioritaire</div><div class="flex items-center justify-center gap-2 text-indigo-100">✓ Webinaire exclusif sur l'optimisation des conversions</div>
+      </div>
+      <a href="#" class="inline-flex items-center gap-2 bg-white text-indigo-600 hover:bg-slate-100 h-14 px-10 text-base font-semibold rounded-full shadow-2xl">
+        Rejoignez LandingIA aujourd'hui →
+      </a>
+    </div>
+  </section>
+
+  
+  <!-- FAQ Section -->
+  <section class="px-6 py-16 md:px-12 md:py-20">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold text-center text-slate-900 mb-12">Questions fréquentes</h2>
+      <div class="space-y-4">
+        
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+          <h4 class="font-semibold text-slate-900 mb-2">Qu'est-ce que LandingIA ?</h4>
+          <p class="text-slate-600">LandingIA est une application SaaS no-code qui vous permet de créer des landing pages optimisées en quelques secondes, sans aucune compétence technique.</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+          <h4 class="font-semibold text-slate-900 mb-2">Ai-je besoin de compétences en design ou en développement ?</h4>
+          <p class="text-slate-600">Non ! Tout est automatisé et conçu pour être extrêmement simple d'utilisation, même pour ceux qui n'ont aucune connaissance technique.</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+          <h4 class="font-semibold text-slate-900 mb-2">Puis-je tester différentes versions de ma landing page ?</h4>
+          <p class="text-slate-600">Oui, notre outil facilite l'A/B testing en vous permettant de générer plusieurs versions de vos pages en un clin d'œil.</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+          <h4 class="font-semibold text-slate-900 mb-2">Comment puis-je publier ma landing page ?</h4>
+          <p class="text-slate-600">Vous pouvez exporter votre landing page ou la mettre en ligne directement depuis notre application en quelques clics.</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+          <h4 class="font-semibold text-slate-900 mb-2">Y a-t-il un support en cas de questions ?</h4>
+          <p class="text-slate-600">Absolument, nous offrons un support client premium pour vous aider dans toutes vos questions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Final CTA -->
+  <section class="px-6 py-16 md:px-12 md:py-20 bg-slate-900 text-white text-center">
+    <div class="max-w-2xl mx-auto">
+      <div class="w-16 h-16 bg-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-8">🛡️</div>
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">Prêt à révolutionner votre façon de créer des landing pages ?</h2>
+      <p class="text-slate-400 mb-8">Ne laissez plus vos idées sur le papier.</p>
+      <a href="https://vivacious-landing-ai-build.base44.app" class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white h-14 px-10 text-base font-semibold rounded-full">
+        Essayez LandingIA gratuitement dès aujourd'hui ! →
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>
